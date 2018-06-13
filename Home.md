@@ -8,9 +8,9 @@ So, the first task would have to be to find a generic way of optimally decomposi
 
 The tentative work plan is as follows:
 1. Find a decomposition algorithm
-  - We are going to assume that n x n cores are used.
-  - We need to find out the maximum number of usable cores on 4 nodes of bridges.
-2. Construct ghost nodes in each sub-domain.
-3. Synchronize ghost nodes using a proper type of MPI send and recerive.
-4. Test the MPI performance.
-5. See if bringing in the loop-level parallelization would further accelerate the code.
+   - We are going to assume that n x n cores are used.
+   - We need to find out the maximum number of usable cores on 4 nodes of bridges.
+1. Construct ghost nodes in each sub-domain.
+1. Synchronize ghost nodes using a proper type of MPI send and recerive.
+1. Test the MPI performance.
+1. See if bringing in the loop-level parallelization would further accelerate the code.
