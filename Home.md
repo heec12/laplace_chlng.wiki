@@ -1,0 +1,16 @@
+Here we log our efforts to achieve good performance of the Laplace code using hybrid parallelization.
+# Loop-level parallelization
+The most time-consuming loops have been parallelized with OpenMP and OpenACC already.
+
+# Domain-decomposition by MPI
+The working code, 'laplace-mpi-sol.c,' is hard-wired to decompose the domain into 4 sub-domains along only one dimension.
+So, the first task would have to be to find a generic way of optimally decomposing the domain with 10k x 10k nodes.
+
+The tentative work plan is as follows:
+1. Find a decomposition algorithm
+  - We are going to assume that n x n cores are used.
+  - We need to find out the maximum number of usable cores on 4 nodes of bridges.
+2. Construct ghost nodes in each sub-domain.
+3. Synchronize ghost nodes using a proper type of MPI send and recerive.
+4. Test the MPI performance.
+5. See if bringing in the loop-level parallelization would further accelerate the code.
