@@ -3,7 +3,7 @@ Here we log our efforts to achieve good performance of the Laplace code using hy
 The most time-consuming loops have been parallelized with OpenMP and OpenACC already.
 # Target hardware configuration
 In RSM_GPU CPUS is 2 Intel Haswell (E5-2695 v3) CPUs, 14 cores/CPU, 2.3 - 3.3 GHz[from bridges user manual](https://portal.xsede.org/psc-bridges)
-So, in 4 nodes case 4*2*14 = 112
+So, in 4 nodes case 4x2x14 = 112
 # Domain-decomposition by MPI
 The working code, 'laplace-mpi-sol.c,' is hard-wired to decompose the domain into 4 sub-domains along only one dimension.
 So, the first task would have to be to find a generic way of optimally decomposing the domain with 10k x 10k nodes.
