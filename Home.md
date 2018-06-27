@@ -18,3 +18,13 @@ The tentative work plan is as follows:
 1. Synchronize ghost nodes using a proper type of MPI send and recerive.
 1. Test the MPI performance.
 1. See if bringing in the loop-level parallelization would further accelerate the code.
+
+## Preliminary performance data
+- 1k x 1k results measured on ptah with the executable created by `mpicc -o ./laplace_MPI -lm -O2 ./laplace_MPI.c`
+
+| proc  |   run time (s) |  speedup (= 1-core run time / n-core run time) |
+| ----- | ----- | ----- |
+|   1   |          17    |                           |
+|   4   |          5     |           3.4 (ideal: 4)  |
+|   9   |          2.3   |           7.4 (9)         |
+|  16   |          1.3   |          11 (16)          |
