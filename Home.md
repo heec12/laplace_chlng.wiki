@@ -47,4 +47,6 @@ The tentative work plan is as follows:
 |   9   |          266.673   |              |
 |  16   |          183.182   |              |
 |  25   |          238.590   |              | 
+
+
 : Bridges are working better than ptah until 16 nodes case but poorer in 25 cores case. Seun think it is because we're just using 1 node. Babo👎 
