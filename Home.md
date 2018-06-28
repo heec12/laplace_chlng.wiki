@@ -28,3 +28,12 @@ The tentative work plan is as follows:
 |   4   |          5     |           3.4 (ideal: 4)  |
 |   9   |          2.3   |           7.4 (9)         |
 |  16   |          1.3   |          11 (16)          |
+
+- 10k x 10k results measured on ptah with the executable created by `mpicc -o laplace_MPI laplace_MPI.c -lm -O2`
+
+| proc  |   run time (s) |  speedup (= 1-core run time / n-core run time) |
+| ----- | ----- | ----- |
+|   1   |          2025.08    |                           |
+|   4   |          541.95     |           3.7 (ideal: 4)  |
+|   9   |          352.33   |           5.7 (9)         |
+|  16   |          302.915   |          6.7 (16)          |
